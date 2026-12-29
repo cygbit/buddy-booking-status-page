@@ -6,12 +6,12 @@
     "slug": "production-api",
     "status": "down",
     "uptime": "98.17%",
-    "uptimeDay": "79.47%",
-    "uptimeWeek": "97.07%",
-    "uptimeMonth": "99.33%",
+    "uptimeDay": "78.36%",
+    "uptimeWeek": "96.91%",
+    "uptimeMonth": "99.29%",
     "uptimeYear": "98.17%",
     "time": 154,
-    "timeDay": 148,
+    "timeDay": 149,
     "timeWeek": 149,
     "timeMonth": 150,
     "timeYear": 154,
@@ -25,7 +25,7 @@
       "2026-04-18": 21,
       "2026-05-22": 33,
       "2026-06-03": 46,
-      "2026-12-29": 296
+      "2026-12-29": 312
     }
   },
   {
@@ -40,7 +40,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "77.08%",
     "time": 168,
-    "timeDay": 163,
+    "timeDay": 164,
     "timeWeek": 160,
     "timeMonth": 160,
     "timeYear": 168,
