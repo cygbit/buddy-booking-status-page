@@ -5,13 +5,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/business-api.bookwithbuddy.com.ico",
     "slug": "production-api",
     "status": "down",
-    "uptime": "98.24%",
-    "uptimeDay": "97.63%",
-    "uptimeWeek": "99.66%",
-    "uptimeMonth": "99.92%",
-    "uptimeYear": "98.24%",
+    "uptime": "98.23%",
+    "uptimeDay": "95.91%",
+    "uptimeWeek": "99.42%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "98.23%",
     "time": 155,
-    "timeDay": 149,
+    "timeDay": 148,
     "timeWeek": 149,
     "timeMonth": 150,
     "timeYear": 155,
@@ -25,7 +25,7 @@
       "2026-04-18": 21,
       "2026-05-22": 33,
       "2026-06-03": 46,
-      "2026-12-29": 34
+      "2026-12-29": 59
     }
   },
   {
